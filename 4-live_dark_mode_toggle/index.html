@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Toggle - Live</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body{
+            height: 100%;
+            width: 100%;
+        }
+
+        body.light{
+            background-color: antiquewhite;
+            color: black;
+        }
+
+        body.dark{
+            background-color: grey;
+            color: whitesmoke;
+        }
+
+        body{
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        h1{
+            font-size: 200px;
+            font-family: "Gilroy-Regular";
+            font-weight: 600;
+        }
+
+        .container{
+            height: 100%;
+            width: 100%;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        button{
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 20px;
+            cursor: pointer;
+            font-family: "Gilroy-Regular";
+            font-weight: 600;
+            border-radius: 10px;
+            background-color: rgb(60, 60, 57);
+            color: white;
+        }
+
+    </style>
+
+
+</head>
+<body class="light">
+    <div class="container">
+        <h1>Theme Preference</h1>
+        <button id="toggle">Toggle Theme</button>
+    </div>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>

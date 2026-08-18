@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saad — JS Core Experiments</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        background: #080808;
+        color: #fff;
+        font-family: 'Inter', system-ui, sans-serif;
+        padding: 64px 48px;
+        min-height: 100vh;
+    }
+
+    header {
+        margin-bottom: 64px;
+    }
+
+    h1 {
+        font-size: clamp(2rem, 4vw, 3.5rem);
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        margin-bottom: 6px;
+    }
+
+    header p {
+        color: #444;
+        font-size: 14px;
+        letter-spacing: 0.02em;
+        margin-bottom: 10px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    a {
+        display: block;
+        padding: 28px;
+        border: 1px solid #1a1a1a;
+        border-radius: 12px;
+        color: #fff;
+        text-decoration: none;
+        background: #0f0f0f;
+        transition: border-color 250ms ease, background 250ms ease, transform 250ms ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    a::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 50% 0%, #ffffff08 0%, transparent 70%);
+        opacity: 0;
+        transition: opacity 300ms ease;
+    }
+
+    a:hover {
+        border-color: #2a2a2a;
+        background: #111;
+        transform: translateY(-2px);
+    }
+
+    a:hover::before {
+        opacity: 1;
+    }
+
+    .num {
+        font-size: 11px;
+        color: #b3ff00;
+        margin-bottom: 12px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+    }
+
+    .name {
+        font-size: 17px;
+        font-weight: 500;
+        margin-bottom: 8px;
+        letter-spacing: -0.01em;
+    }
+
+    .desc {
+        font-size: 13px;
+        color: #555;
+        line-height: 1.5;
+    }
+
+    .arrow {
+        position: absolute;
+        top: 28px;
+        right: 28px;
+        color: #333;
+        font-size: 18px;
+        transition: color 250ms ease, transform 250ms ease;
+    }
+
+    a:hover .arrow {
+        color: #666;
+        transform: translate(2px, -2px);
+    }
+
+    .desc { font-size: 13px; color: #555; margin-top: 6px; }
+    </style>
+</head>
+<body>
+  <h1>HTML-CSS Experiments</h1>
+  <p>Saad Mehmood</p>
+  <div class="grid">
+    <a href ="https://screen-typer.netlify.app/" target="_blank">
+      <div class="num">01</div>
+      <div class="name">Type On Screen</div>
+    </a>
+    <a href="https://card-generator-user.netlify.app/" target="_blank">
+      <div class="num">02</div>
+      <div class="name">Card Generator</div>
+    </a>
+    <a href="https://mouse-mover.netlify.app/" target="_blank">
+      <div class="num">03</div>
+      <div class="name">Practically Nothing</div>
+    </a>
+    <a href="https://system-theme-toggle.netlify.app/" target="_blank">
+      <div class="num">04</div>
+      <div class="name">System Dark Mode Toggle</div>
+      <div class="desc">Syncs the theme preference of the site with your system.
+                        Change the theme in your system and see the effect on the site.
+      </div>
+    </a>
+    <a href="https://search-me-please.netlify.app/" target="_blank">
+      <div class="num">05</div>
+      <div class="name">Search Me</div>
+    </a>
+  </div>
+</body>
+</html>
